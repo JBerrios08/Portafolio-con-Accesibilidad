@@ -1,185 +1,349 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
   <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1" name="viewport" />
-    <title>Portafolio de Jaime</title>
-    <link href="/css/styles.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portafolio accesible de Jaime Berrios: desarrollo front end, automatización, Python, Arduino y proyectos web inclusivos."
+    />
+    <meta name="author" content="Jaime Berrios" />
+    <meta name="robots" content="index, follow" />
+    <meta
+      name="keywords"
+      content="Jaime Berrios, portafolio accesible, desarrollador front end, HTML, CSS, JavaScript, Python, Arduino, accesibilidad web, SEO"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Portafolio accesible de Jaime Berrios" />
+    <meta
+      property="og:description"
+      content="Conoce los proyectos web, de automatización y de hardware creativo de Jaime Berrios."
+    />
+    <meta property="og:locale" content="es_SV" />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Portafolio accesible de Jaime Berrios"
+    />
+    <meta
+      name="twitter:description"
+      content="Portafolio personal accesible y optimizado para SEO de Jaime Berrios."
+    />
+    <title>Portafolio accesible de Jaime Berrios | Front End</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css?family=Open+Sans|Oswald&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;700&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+    <link href="css/styles.css" rel="stylesheet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jaime Berrios",
+        "jobTitle": "Desarrollador Front End",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "San Miguel",
+          "addressCountry": "SV"
+        },
+        "knowsAbout": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Python",
+          "Arduino",
+          "Accesibilidad web",
+          "SEO"
+        ],
+        "sameAs": ["https://github.com/JBerrios08"]
+      }
+    </script>
   </head>
 
   <body>
-    <a href="#main" class="skip-link">Saltar al contenido</a>
+    <a href="#main" class="skip-link">Saltar al contenido principal</a>
 
-    <header>
-      <img src="img/jaime.jpeg" alt="Jaime Berrios" class="header-img" />
-      <h1 class="header">Jaime Berrios</h1>
-      <h2 class="subtitle">Desarrollador Front End</h2>
-
-      <nav>
+    <header class="site-header" id="inicio">
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a
+          class="brand"
+          href="#inicio"
+          aria-label="Ir al inicio del portafolio de Jaime"
+        >
+          <span class="brand-icon" aria-hidden="true">JB</span>
+          <span>Jaime Berrios</span>
+        </a>
         <ul class="navigation">
-          <li class="nav-item"><a href="/acerca-de">Acerca de</a></li>
-          <li class="nav-item"><a href="/proyectos">Mis Proyectos</a></li>
-          <li class="nav-item"><a href="/contacto">Contacto</a></li>
+          <li><a href="#acerca-de">Acerca de</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
         </ul>
       </nav>
+
+      <div class="hero">
+        <div class="hero-avatar" aria-hidden="true">
+          <i class="fa-solid fa-user-code"></i>
+        </div>
+        <p class="eyebrow">Portafolio accesible</p>
+        <h1>Jaime Berrios</h1>
+        <p class="subtitle">
+          Desarrollador Front End enfocado en experiencias web inclusivas,
+          automatización y proyectos tecnológicos creativos.
+        </p>
+        <div class="hero-actions" aria-label="Acciones principales">
+          <a class="button button-primary" href="#proyectos">Ver proyectos</a>
+          <a class="button button-secondary" href="#contacto"
+            >Contactar a Jaime</a
+          >
+        </div>
+      </div>
     </header>
 
-    <main id="main">
-      <section>
-        <h2 class="header">Acerca de</h2>
-        <p class="intro">
-          ¡Hola! Soy Jaime Berrios 👋 Soy de San Miguel, El Salvador, y me
-          gusta crear proyectos tecnológicos combinando programación, diseño y
-          creatividad. Me interesa el desarrollo web, la automatización y la
-          creación de soluciones prácticas con herramientas como HTML, CSS,
-          JavaScript, Python, Arduino y GitHub.
-          <br /><br />
-          En este portafolio encontrarás algunos de mis proyectos recientes,
-          incluyendo trabajos relacionados con desarrollo web, sistemas con
-          sensores, radar con Python y Arduino, y propuestas digitales. También
-          puedes contactarme si quieres hablar sobre tecnología, programación o
-          algún proyecto creativo.
-        </p>
-
-        <ul class="social-media">
-          <li>
-            <a href="https://twitter.com/" target="_blank">
-              <img src="img/twitter.png" alt="Twitter" />
-              <p class="social-link-text">Twitter</p>
-            </a>
-          </li>
-
-          <li>
-            <a href="https://github.com/JBerrios08" target="_blank">
-              <img src="img/github-logo.png" alt="GitHub" />
-              <p class="social-link-text">GitHub</p>
-            </a>
-          </li>
-
-          <li>
-            <a href="https://www.linkedin.com/" target="_blank">
-              <img src="img/linkedin.png" alt="LinkedIn" />
-              <p class="social-link-text">LinkedIn</p>
-            </a>
-          </li>
-        </ul>
+    <main id="main" tabindex="-1">
+      <section class="section" id="acerca-de" aria-labelledby="acerca-title">
+        <div class="section-content two-columns">
+          <div>
+            <p class="eyebrow">Acerca de</p>
+            <h2 id="acerca-title">Hola, soy Jaime</h2>
+          </div>
+          <div class="intro">
+            <p>
+              Soy Jaime Berrios, de San Miguel, El Salvador. Me gusta crear
+              proyectos tecnológicos combinando programación, diseño,
+              accesibilidad y creatividad.
+            </p>
+            <p>
+              En este portafolio encontrarás proyectos de desarrollo web,
+              sistemas con sensores, radar con Python y Arduino, y propuestas
+              digitales pensadas para funcionar bien en distintos dispositivos y
+              para todas las personas.
+            </p>
+          </div>
+        </div>
       </section>
 
-      <section>
-        <h2 class="header">Mis Proyectos</h2>
+      <section
+        class="section section-alt"
+        id="habilidades"
+        aria-labelledby="habilidades-title"
+      >
+        <div class="section-content">
+          <p class="eyebrow">Tecnologías</p>
+          <h2 id="habilidades-title">Habilidades principales</h2>
+          <ul class="skills-list" aria-label="Tecnologías usadas por Jaime">
+            <li>
+              <i class="fa-brands fa-html5" aria-hidden="true"></i>HTML
+              semántico
+            </li>
+            <li>
+              <i class="fa-brands fa-css3-alt" aria-hidden="true"></i>CSS
+              responsivo
+            </li>
+            <li>
+              <i class="fa-brands fa-js" aria-hidden="true"></i>JavaScript
+            </li>
+            <li>
+              <i class="fa-brands fa-python" aria-hidden="true"></i>Python
+            </li>
+            <li>
+              <i class="fa-solid fa-microchip" aria-hidden="true"></i>Arduino
+            </li>
+            <li>
+              <i class="fa-brands fa-github" aria-hidden="true"></i>GitHub
+            </li>
+            <li>
+              <i class="fa-solid fa-universal-access" aria-hidden="true"></i
+              >Accesibilidad
+            </li>
+            <li>
+              <i
+                class="fa-solid fa-magnifying-glass-chart"
+                aria-hidden="true"
+              ></i
+              >SEO técnico
+            </li>
+          </ul>
+        </div>
+      </section>
 
-        <div class="carousel">
-          <button class="arrow arrow-left" aria-label="botón anterior"></button>
+      <section class="section" id="proyectos" aria-labelledby="proyectos-title">
+        <div class="section-content">
+          <p class="eyebrow">Trabajo reciente</p>
+          <h2 id="proyectos-title">Proyectos de Jaime</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <img
+                src="img/project1.png"
+                width="500"
+                height="800"
+                loading="lazy"
+                alt="Vista previa de una interfaz web desarrollada por Jaime"
+              />
+              <div>
+                <h3>Portafolio web accesible</h3>
+                <p>
+                  Sitio personal creado con HTML, CSS y JavaScript, optimizado
+                  para navegación por teclado, etiquetas semánticas y SEO.
+                </p>
+              </div>
+            </article>
 
-          <div class="window">
-            <ul class="project-container">
-              <li class="project1-container">
-                <button class="project1 project">
-                  <img
-                    src="img/project1.png"
-                    class="project-img"
-                    alt="Proyecto de desarrollo web"
-                  />
-                </button>
-              </li>
+            <article class="project-card">
+              <img
+                src="img/project2.png"
+                width="500"
+                height="800"
+                loading="lazy"
+                alt="Vista previa de un proyecto de radar con Python y Arduino"
+              />
+              <div>
+                <h3>Radar con Python y Arduino</h3>
+                <p>
+                  Integración de hardware, sensores y visualización con Python
+                  para detectar objetos y representar datos en pantalla.
+                </p>
+              </div>
+            </article>
 
-              <li class="project2-container">
-                <button class="project2 project">
-                  <img
-                    src="img/project2.png"
-                    class="project-img"
-                    alt="Proyecto de radar con Python y Arduino"
-                  />
-                </button>
-              </li>
+            <article class="project-card">
+              <img
+                src="img/project3.png"
+                width="500"
+                height="800"
+                loading="lazy"
+                alt="Vista previa de un sistema con sensores y servomotor"
+              />
+              <div>
+                <h3>Sistema con sensores</h3>
+                <p>
+                  Prototipo con sensores y servomotor para resolver una tarea
+                  física mediante automatización y control electrónico.
+                </p>
+              </div>
+            </article>
 
-              <li class="project3-container">
-                <button class="project3 project">
-                  <img
-                    src="img/project3.png"
-                    class="project-img"
-                    alt="Proyecto con sensores y servomotor"
-                  />
-                </button>
-              </li>
+            <article class="project-card">
+              <img
+                src="img/project4.png"
+                width="500"
+                height="800"
+                loading="lazy"
+                alt="Vista previa de una propuesta creativa digital"
+              />
+              <div>
+                <h3>Propuesta digital creativa</h3>
+                <p>
+                  Diseño de una solución visual para comunicar ideas técnicas de
+                  forma clara, ordenada y fácil de entender.
+                </p>
+              </div>
+            </article>
 
-              <li class="project4-container" aria-hidden="true">
-                <button class="project4 project" tabindex="-1">
-                  <img
-                    src="img/project4.png"
-                    class="project-img"
-                    alt="Proyecto creativo digital"
-                  />
-                </button>
-              </li>
-
-              <li class="project5-container" aria-hidden="true">
-                <button class="project5 project" tabindex="-1">
-                  <img
-                    src="img/project5.png"
-                    class="project-img"
-                    alt="Proyecto académico o tecnológico"
-                  />
-                </button>
-              </li>
-            </ul>
+            <article class="project-card">
+              <img
+                src="img/project5.png"
+                width="500"
+                height="800"
+                loading="lazy"
+                alt="Vista previa de un proyecto académico de tecnología"
+              />
+              <div>
+                <h3>Proyecto académico tecnológico</h3>
+                <p>
+                  Trabajo práctico donde se aplican fundamentos de programación,
+                  investigación y documentación técnica.
+                </p>
+              </div>
+            </article>
           </div>
-
-          <button class="arrow arrow-right" aria-label="botón siguiente"></button>
         </div>
       </section>
     </main>
 
-    <footer class="contact-section">
-      <h2 class="header">Contacto</h2>
-      <p class="intro">
-        Para mandarme un mensaje puedes usar el siguiente formulario.
-      </p>
+    <footer
+      class="contact-section"
+      id="contacto"
+      aria-labelledby="contacto-title"
+    >
+      <div class="section-content contact-grid">
+        <div>
+          <p class="eyebrow">Contacto</p>
+          <h2 id="contacto-title">Hablemos de tu proyecto</h2>
+          <p class="intro">
+            Puedes escribirle a Jaime usando el formulario. Todos los campos son
+            obligatorios y tienen etiquetas visibles para facilitar su uso.
+          </p>
+          <ul class="social-media" aria-label="Perfil público de Jaime">
+            <li>
+              <a
+                href="https://github.com/JBerrios08"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub de Jaime</span>
+              </a>
+            </li>
+          </ul>
+        </div>
 
-      <form class="form-container">
-        <label class="form-label">Nombre</label>
-        <input type="text" aria-label="nombre" id="name" />
-        <span id="name-error" aria-live="assertive"></span>
+        <form class="form-container" novalidate>
+          <div class="form-field">
+            <label for="name">Nombre</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              autocomplete="name"
+              required
+            />
+            <span
+              class="error-message"
+              id="name-error"
+              aria-live="polite"
+            ></span>
+          </div>
 
-        <br />
+          <div class="form-field">
+            <label for="email">Correo electrónico</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              required
+            />
+            <span
+              class="error-message"
+              id="email-error"
+              aria-live="polite"
+            ></span>
+          </div>
 
-        <label class="form-label">Correo</label>
-        <input type="text" aria-label="correo" />
+          <div class="form-field">
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+            <span
+              class="error-message"
+              id="message-error"
+              aria-live="polite"
+            ></span>
+          </div>
 
-        <br />
-
-        <label class="message-input">
-          Mensaje
-          <input type="text" />
-          <br />
-        </label>
-
-        <button class="send-button">Enviar</button>
-      </form>
+          <button class="send-button" type="submit">Enviar mensaje</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
     </footer>
 
-    <div class="notification" aria-live="assertive"></div>
-
-    <div class="modal-container">
-      <div class="modal">
-        <h2 class="header" id="modal-header" tabindex="0">
-          Ejemplo de un proyecto de Jaime
-        </h2>
-
-        <img
-          src="img/project1.png"
-          class="modal-project-image"
-          alt="Captura de pantalla de un proyecto de Jaime"
-        />
-
-        <button class="modal-button">Cerrar</button>
-      </div>
-    </div>
-
-    <script src="/js/script.js" type="text/javascript"></script>
+    <script src="js/script.js" defer></script>
   </body>
 </html>
